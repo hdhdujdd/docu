@@ -1,0 +1,21 @@
+{
+  "name": "docusphere-knowledgex",
+  "private": true,
+  "version": "0.2.0",
+  "workspaces": [
+    "apps/web",
+    "apps/extension",
+    "workers/api",
+    "packages/shared"
+  ],
+  "scripts": {
+    "build": "npm run build -w @docusphere/web && npm run build -w @docusphere/api",
+    "build:extension": "npm run build -w @knowledgex/extension",
+    "dev:web": "npm run dev -w @docusphere/web",
+    "dev:api": "npm run dev -w @docusphere/api"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "wrangler": "^4.5.0"
+  }
+}
